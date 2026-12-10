@@ -1,6 +1,6 @@
 model,millor configuració,AUC (mitjana ± sd),accuracy (mitjana ± sd),AUC per defecte,temps cerca (s)
-LogReg,"{'C': np.float64(0.01), 'penalty': 'l1', 'solver': 'liblinear'}",0.7207 ± 0.0133,0.6539 ± 0.0078,0.7203,4.1
-SVM,"{'C': np.float64(6.5412), 'gamma': np.float64(0.001), 'kernel': 'rbf'}",0.7203 ± 0.0132,0.6546 ± 0.0063,0.713,328.0
-HistGB,"{'learning_rate': 0.05, 'max_depth': 2, 'max_iter': 100, 'min_samples_leaf': 60}",0.7198 ± 0.0135,0.6494 ± 0.0064,0.7119,19.8
-RandomForest,"{'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7194 ± 0.0133,0.6527 ± 0.0083,0.6713,137.6
-KNN,"{'metric': 'euclidean', 'n_neighbors': 101, 'weights': 'uniform'}",0.7105 ± 0.0128,0.6461 ± 0.0109,0.6474,10.0
+LogReg,"{'C': np.float64(0.01), 'penalty': 'l1', 'solver': 'liblinear'}",0.7207 ± 0.0133,0.6539 ± 0.0078,0.7203,4.5
+SVM,"{'C': np.float64(6.5412), 'gamma': np.float64(0.001), 'kernel': 'rbf'}",0.7203 ± 0.0132,0.6546 ± 0.0063,0.713,336.3
+HistGB,"{'learning_rate': 0.05, 'max_depth': 2, 'max_iter': 100, 'min_samples_leaf': 60}",0.7198 ± 0.0135,0.6494 ± 0.0064,0.7119,20.4
+RandomForest,"{'max_depth': 5, 'min_samples_leaf': 1, 'n_estimators': 300}",0.7194 ± 0.0133,0.6527 ± 0.0083,0.6713,135.5
+KNN,"{'metric': 'euclidean', 'n_neighbors': 101, 'weights': 'uniform'}",0.7105 ± 0.0128,0.6461 ± 0.0109,0.6474,8.4
