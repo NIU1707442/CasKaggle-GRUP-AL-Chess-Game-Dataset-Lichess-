@@ -73,3 +73,13 @@ Primer, executar src\chess_utils.py. Després, executar exploration.ipynb; tots 
 2. Incertesa del rating (p. ex. la desviació de Glicko): hi ha molts ratings 1500, que probablement són valors inicials.
 3. Tasques amb més informació (jugades, temps de rellotge, avaluació de motor) o amb els empats com a tercera classe.
 4. Validació externa i temporal per eliminar del tot el leakage residual per jugadors.
+
+## Declaració de us de IA.
+
+| | La vostra resposta |
+|---|---|
+| Quina eina heu fet servir | Claude |
+| Per a què exactament | Generar el codi dels gràfics i el codi del segon experiment de la fase 4. |
+| Com heu verificat el que us ha donat | He comprovat que els gràfics representessin correctament allò que volíem mostrar i que els valors dels eixos tinguessin sentit lògic. |
+| Què heu decidit vosaltres | El codi de les funcions i les respostes escrites són meves. |
+| Què no heu delegat | La lògica ni el raonament dels experiments. Només hem delegat la generació del codi dels gràfics amb plt, ja que considerem que és una part poc relacionada amb els continguts de l'assignatura i que la IA és una bona eina per a la representació visual de les dades. |
