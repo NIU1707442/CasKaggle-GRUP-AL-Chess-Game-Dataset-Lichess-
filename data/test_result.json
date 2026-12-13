@@ -1,0 +1,1 @@
+{"model": "LogReg", "tau": 0.5, "oof_auc": 0.7212682551824546, "n_train": 14502, "n_test": 3723, "evaluacions_del_test": 1}

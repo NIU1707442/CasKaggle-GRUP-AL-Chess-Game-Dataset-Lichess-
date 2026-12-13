@@ -1,7 +1,8 @@
-numpy
-pandas
-scipy
+# Llibreries necessàries (Python >= 3.10)
+# Llavor fixa: RANDOM_STATE = 42 (definida a src/chess_utils.py) per a split, CV, cerques, bootstrap i models.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
 scikit-learn>=1.3
-matplotlib
-seaborn
+matplotlib>=3.9
 jupyter
